@@ -1,0 +1,12 @@
+# shell 脚本必须是 LF 行尾。
+#
+# scripts/*.sh 在跨平台环境(macOS / Linux / WSL)下若混入 CRLF,
+# shebang 行尾多一个回车符会导致 "env: bash^M: No such file or directory"。
+#
+# 这里把行尾钉死，防止再被 Windows 上的编辑器改回去。
+*.sh       text eol=lf
+Makefile   text eol=lf
+*.py       text eol=lf
+*.sql      text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
